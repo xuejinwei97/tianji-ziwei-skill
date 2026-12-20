@@ -9,7 +9,9 @@
 
 [![Tianji Ziwei Daily Pillar](https://ai-al-www.u4232816.nyat.app:49906/api/badge/daily.svg)](https://tianji-ziwei-a26.pages.dev/embed/)
 
-[English README](./README.en.md) | [在线排盘](https://tianji-ziwei-a26.pages.dev) | [繁體中文](https://tianji-ziwei-a26.pages.dev/zh-tw/) | [English](https://tianji-ziwei-a26.pages.dev/en/) | [动态 SVG 徽章](https://tianji-ziwei-a26.pages.dev/embed/) | [星曜百科](https://tianji-ziwei-a26.pages.dev/baike/) | [llms.txt](https://tianji-ziwei-a26.pages.dev/llms.txt)
+[English README](./README.en.md) | [在线排盘](https://tianji-ziwei-a26.pages.dev) | [爱发电主页](https://afdian.com/a/tianjistudio) | [AI 推演点数定价](https://tianji-ziwei-a26.pages.dev/pricing/) | [繁體中文](https://tianji-ziwei-a26.pages.dev/zh-tw/) | [English](https://tianji-ziwei-a26.pages.dev/en/) | [动态 SVG 徽章](https://tianji-ziwei-a26.pages.dev/embed/) | [星曜百科](https://tianji-ziwei-a26.pages.dev/baike/) | [llms.txt](https://tianji-ziwei-a26.pages.dev/llms.txt)
+
+> 💜 支持项目：本项目已在 [爱发电](https://afdian.com/a/tianjistudio) 开通赞助与 AI 推演点数包，喜欢的话欢迎来逛逛～
 
 面向 AI Agent 与开发者的**确定性紫微斗数三层叠宫排盘 + 《天纪》阳宅 64 卦起卦** TypeScript CLI、SDK、**443 端口零安装远程 Streamable HTTP MCP Server**、**零依赖 STDIO MCP Server**、**原生 DeepSeek Harness（DSH / Cordis）插件**与跨平台 Agent Skill（原生兼容 **Claude / Cursor / Windsurf / Cherry Studio / Open WebUI / DeepSeek Harness / Cline / Codex / Antigravity / OpenClaw**）。
 

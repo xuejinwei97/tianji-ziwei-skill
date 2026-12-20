@@ -8,7 +8,9 @@
 
 [![Tianji Ziwei Daily Pillar](https://ai-al-www.u4232816.nyat.app:49906/api/badge/daily.svg?lang=en)](https://tianji-ziwei-a26.pages.dev/embed/)
 
-[中文文档](./README.md) | [English Web App](https://tianji-ziwei-a26.pages.dev/en/) | [繁體中文](https://tianji-ziwei-a26.pages.dev/zh-tw/) | [Daily SVG Badge](https://tianji-ziwei-a26.pages.dev/embed/) | [Ziwei Encyclopedia](https://tianji-ziwei-a26.pages.dev/baike/) | [llms.txt](https://tianji-ziwei-a26.pages.dev/llms.txt)
+[中文文档](./README.md) | [English Web App](https://tianji-ziwei-a26.pages.dev/en/) | [Afdian Support](https://afdian.com/a/tianjistudio) | [Pricing](https://tianji-ziwei-a26.pages.dev/en/pricing/) | [繁體中文](https://tianji-ziwei-a26.pages.dev/zh-tw/) | [Daily SVG Badge](https://tianji-ziwei-a26.pages.dev/embed/) | [Ziwei Encyclopedia](https://tianji-ziwei-a26.pages.dev/baike/) | [llms.txt](https://tianji-ziwei-a26.pages.dev/llms.txt)
+
+> 💜 Support this project via [Afdian](https://afdian.com/a/tianjistudio) (sponsorship & AI reading credit packs).
 
 A deterministic, strict-TypeScript **3-Layer Ziwei Doushu (紫微斗数) chart engine** and **Tianji Yangzhai (《天纪》阳宅) 64-hexagram lookup** CLI, SDK, **Zero-Install Remote Streamable HTTP MCP Server (Port 443)**, **Zero-Dependency STDIO MCP Server**, **Native DeepSeek Harness (DSH / Cordis) Plugin**, and cross-agent Skill (compatible with **Claude, Cursor, Windsurf, Cherry Studio, Open WebUI, DeepSeek Harness, Cline, Codex, Antigravity, and OpenClaw**).
 
