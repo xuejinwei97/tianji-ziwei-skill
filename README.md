@@ -7,25 +7,46 @@
 [![Listed in Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/badge.svg)](https://github.com/Sagargupta16/awesome-mcp-servers)
 [![Glama MCP Server](https://glama.ai/mcp/servers/xuejinwei97/tianji-ziwei-skill/badges/score.svg)](https://glama.ai/mcp/servers/xuejinwei97/tianji-ziwei-skill)
 
-[![Tianji Ziwei Daily Pillar](https://ai-al-www.u4232816.nyat.app:49906/api/badge/daily.svg)](https://tianji-ziwei-a26.pages.dev/embed/)
+[English README](./README.en.md) | [在线排盘](https://tianji-ziwei-a26.pages.dev) | [2027 流年](https://tianji-ziwei-a26.pages.dev/2027/) | [繁體中文](https://tianji-ziwei-a26.pages.dev/zh-tw/) | [English](https://tianji-ziwei-a26.pages.dev/en/) | [动态 SVG 挂件](https://tianji-ziwei-a26.pages.dev/embed/) | [爱发电主页](https://afdian.com/a/tianjistudio) | [AI 推演点数定价](https://tianji-ziwei-a26.pages.dev/pricing/) | [llms.txt](https://tianji-ziwei-a26.pages.dev/llms.txt)
 
-[English README](./README.en.md) | [在线排盘](https://tianji-ziwei-a26.pages.dev) | [爱发电主页](https://afdian.com/a/tianjistudio) | [AI 推演点数定价](https://tianji-ziwei-a26.pages.dev/pricing/) | [繁體中文](https://tianji-ziwei-a26.pages.dev/zh-tw/) | [English](https://tianji-ziwei-a26.pages.dev/en/) | [动态 SVG 徽章](https://tianji-ziwei-a26.pages.dev/embed/) | [星曜百科](https://tianji-ziwei-a26.pages.dev/baike/) | [llms.txt](https://tianji-ziwei-a26.pages.dev/llms.txt)
+> ⭐ 如果本项目帮你省去了手写干支历法 / 紫微排盘 / 阳宅 64 卦的麻烦，欢迎点右上角 **Star** 支持！本项目也在 [爱发电](https://afdian.com/a/tianjistudio) 开通了赞助与 AI 推演点数包，欢迎来逛逛～
 
-> 💜 支持项目：本项目已在 [爱发电](https://afdian.com/a/tianjistudio) 开通赞助与 AI 推演点数包，喜欢的话欢迎来逛逛～
+面向 AI Agent 与开发者的**确定性紫微斗数三层叠宫排盘 + 《天纪》阳宅 64 卦起卦** TypeScript CLI、SDK、**443 端口零安装远程 Streamable HTTP MCP Server**、**A2A 1.0 Agent 端点**、**零依赖 STDIO MCP Server**、**原生 DeepSeek Harness（DSH / Cordis）插件**与跨平台 Agent Skill（原生兼容 **Cherry Studio / Claude Desktop / Claude Code / Cursor / Windsurf / LobeHub / Open WebUI / DeepChat / DeepSeek Harness / Cline / Codex / Antigravity / OpenClaw**）。
 
-面向 AI Agent 与开发者的**确定性紫微斗数三层叠宫排盘 + 《天纪》阳宅 64 卦起卦** TypeScript CLI、SDK、**443 端口零安装远程 Streamable HTTP MCP Server**、**零依赖 STDIO MCP Server**、**原生 DeepSeek Harness（DSH / Cordis）插件**与跨平台 Agent Skill（原生兼容 **Claude / Cursor / Windsurf / Cherry Studio / Open WebUI / DeepSeek Harness / Cline / Codex / Antigravity / OpenClaw**）。
+### Live SVG 挂件实景预览（每日自动更新，零 API Key）
+
+[![Tianji Ziwei Daily Pillar (ZH Dark)](https://tianji-ziwei-a26.pages.dev/api/badge/daily.svg)](https://tianji-ziwei-a26.pages.dev/embed/)
+[![Tianji Ziwei Daily Pillar (EN Light)](https://tianji-ziwei-a26.pages.dev/api/badge/daily.svg?lang=en&theme=light)](https://tianji-ziwei-a26.pages.dev/embed/)
+
+> 🎨 自定义简中 / 繁中 / 英文与深浅色主题，一键复制嵌入 GitHub Profile README：[tianji-ziwei-a26.pages.dev/embed/](https://tianji-ziwei-a26.pages.dev/embed/)
+
+---
+
+## Try Free Live Web Tools（免费在线工具速览）
+
+无需安装、无需登录、纯浏览器即时排盘与查卦（支持简中 / 繁中 / English 三语）：
+
+| 工具入口 | 核心功能 | 免费直达 |
+| --- | --- | --- |
+| **在线紫微排盘** | 本命 × 大限 × 流年三层叠宫排盘 + AI 深度解盘 | [tianji-ziwei-a26.pages.dev](https://tianji-ziwei-a26.pages.dev) |
+| **2027 丁未年流年签** | 2027 火羊年四化（太阴禄/天同权/天机科/巨门忌）速测 | [tianji-ziwei-a26.pages.dev/2027/](https://tianji-ziwei-a26.pages.dev/2027/) |
+| **《天纪》阳宅 64 卦** | 家庭角色 × 居住方位 8×8 归位与地支宫位自测 | [tianji-ziwei-a26.pages.dev/yangzhai/](https://tianji-ziwei-a26.pages.dev/yangzhai/) |
+| **2027 紫微双人合盘** | 双人命盘宫位互补与 2027 流年协同速测 | [tianji-ziwei-a26.pages.dev/hepan/](https://tianji-ziwei-a26.pages.dev/hepan/) |
+| **繁體中文（港台新馬）** | 繁體線上排盤、[2027 運勢](https://tianji-ziwei-a26.pages.dev/zh-tw/2027/)、[陽宅 64 卦](https://tianji-ziwei-a26.pages.dev/zh-tw/yangzhai/)、[雙人合盤](https://tianji-ziwei-a26.pages.dev/zh-tw/hepan/) | [tianji-ziwei-a26.pages.dev/zh-tw/](https://tianji-ziwei-a26.pages.dev/zh-tw/) |
+| **English Portal** | Interactive Zi Wei Dou Shu, [2027 Forecast](https://tianji-ziwei-a26.pages.dev/en/2027/), [Feng Shui 64-Hexagram](https://tianji-ziwei-a26.pages.dev/en/fengshui/) | [tianji-ziwei-a26.pages.dev/en/](https://tianji-ziwei-a26.pages.dev/en/) |
+| **动态 SVG 挂件生成器** | 每日干支 / 节气 / 五行动态徽章（支持 `zh-cn` / `zh-tw` / `en`） | [tianji-ziwei-a26.pages.dev/embed/](https://tianji-ziwei-a26.pages.dev/embed/) |
 
 ---
 
 ## Zero-Install Remote MCP (Streamable HTTP, Port 443)
 
-无需安装 Node.js、无需克隆仓库、免 API Key、免登录，直接填入公共 HTTPS Streamable HTTP 端点即可接入（零 LLM 纯确定性计算，暴露 `analyze_ziwei_chart`、`analyze_yangzhai_hexagram`、`get_2027_annual_focus` 三个只读工具）：
+无需安装 Node.js、无需克隆仓库、免 API Key、免登录，直接填入标准 443 端口 HTTPS Streamable HTTP 端点即可接入（零 LLM 纯确定性计算，暴露 `analyze_ziwei_chart`、`analyze_yangzhai_hexagram`、`get_2027_annual_focus` 三个只读工具）：
 
-- **Remote MCP Endpoint**: `https://tianji-ziwei-a26.pages.dev/mcp`
-- **Transport**: Streamable HTTP (`POST`, HTTPS Port 443, No Auth Required)
+- **Remote MCP Endpoint**: `https://tianji-ziwei-a26.pages.dev/mcp` (`POST`, Streamable HTTP, Port 443, No Auth)
+- **A2A v1.0 / v0.3 Endpoint**: `https://tianji-ziwei-a26.pages.dev/a2a` ([Agent Card](https://tianji-ziwei-a26.pages.dev/.well-known/agent-card.json))
 - **Official MCP Registry**: `io.github.xuejinwei97/tianji-ziwei-skill`
 
-### Claude / Cursor / Windsurf / Cherry Studio / Open WebUI 配置示例
+### Cherry Studio / Cursor / Windsurf / LobeHub / Open WebUI（一键复制 JSON）
 
 ```json
 {
@@ -38,7 +59,33 @@
 }
 ```
 
-> 兼容 Claude Code（`claude mcp add --transport http tianji-ziwei https://tianji-ziwei-a26.pages.dev/mcp`）、Cursor / Windsurf（`url` 字段直接填 `https://tianji-ziwei-a26.pages.dev/mcp`）、Cherry Studio 与 Open WebUI。
+### Claude Code（一行命令接入）
+
+```bash
+claude mcp add --transport http tianji-ziwei https://tianji-ziwei-a26.pages.dev/mcp
+```
+
+### Claude Desktop（`claude_desktop_config.json`）
+
+```json
+{
+  "mcpServers": {
+    "tianji-ziwei": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://tianji-ziwei-a26.pages.dev/mcp"]
+    }
+  }
+}
+```
+
+### 1 秒 `curl` 实测远程 MCP 端点
+
+```bash
+curl -sS -X POST "https://tianji-ziwei-a26.pages.dev/mcp" \
+  -H "Content-Type: application/json" \
+  -H "Accept: application/json, text/event-stream" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"get_2027_annual_focus","arguments":{"birthYear":1995}}}'
+```
 
 ---
 
@@ -229,10 +276,10 @@ console.log(yangzhai.hexagram.name, yangzhai.isProperPosition);
 
 ```markdown
 <!-- Default (Simplified Chinese, Dark theme) -->
-[![Tianji Ziwei Daily Pillar](https://ai-al-www.u4232816.nyat.app:49906/api/badge/daily.svg)](https://tianji-ziwei-a26.pages.dev/embed/)
+[![Tianji Ziwei Daily Pillar](https://tianji-ziwei-a26.pages.dev/api/badge/daily.svg)](https://tianji-ziwei-a26.pages.dev/embed/)
 
 <!-- English / Light theme example -->
-[![Tianji Ziwei Daily Pillar](https://ai-al-www.u4232816.nyat.app:49906/api/badge/daily.svg?lang=en&theme=light)](https://tianji-ziwei-a26.pages.dev/embed/)
+[![Tianji Ziwei Daily Pillar](https://tianji-ziwei-a26.pages.dev/api/badge/daily.svg?lang=en&theme=light)](https://tianji-ziwei-a26.pages.dev/embed/)
 ```
 
 ---
