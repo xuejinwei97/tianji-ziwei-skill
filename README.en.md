@@ -30,7 +30,7 @@ Zero install, no sign-up required — instant browser-side deterministic charts 
 | **Feng Shui 64-Hexagram** | Family role × room direction King Wen hexagram lookup | [tianji-ziwei-a26.pages.dev/en/fengshui/](https://tianji-ziwei-a26.pages.dev/en/fengshui/) |
 | **繁體中文 (TW / HK / SG)** | 線上免費排盤、[2027 運勢](https://tianji-ziwei-a26.pages.dev/zh-tw/2027/)、[陽宅 64 卦](https://tianji-ziwei-a26.pages.dev/zh-tw/yangzhai/)、[雙人合盤](https://tianji-ziwei-a26.pages.dev/zh-tw/hepan/) | [tianji-ziwei-a26.pages.dev/zh-tw/](https://tianji-ziwei-a26.pages.dev/zh-tw/) |
 | **简体中文主站** | 在线排盘、[2027 运势](https://tianji-ziwei-a26.pages.dev/2027/)、[阳宅 64 卦](https://tianji-ziwei-a26.pages.dev/yangzhai/)、[合盘](https://tianji-ziwei-a26.pages.dev/hepan/) | [tianji-ziwei-a26.pages.dev](https://tianji-ziwei-a26.pages.dev) |
-| **Live SVG Badge Studio** | Embeddable daily Heavenly Stem / Solar Term / Five Elements SVG | [tianji-ziwei-a26.pages.dev/embed/](https://tianji-ziwei-a26.pages.dev/embed/) |
+| **Embed Studio & Public JSON API** | Daily SVG badges, Notion 2027 widget & zero-auth JSON API docs | [tianji-ziwei-a26.pages.dev/embed/](https://tianji-ziwei-a26.pages.dev/embed/) |
 
 ## Zero-Install Remote MCP (Streamable HTTP, Port 443)
 
@@ -79,6 +79,22 @@ curl -sS -X POST "https://tianji-ziwei-a26.pages.dev/mcp" \
   -H "Content-Type: application/json" \
   -H "Accept: application/json, text/event-stream" \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"get_2027_annual_focus","arguments":{"birthYear":1995}}}'
+```
+
+## Zero-Auth Public JSON API (Port 443, CORS `*`, Zero-LLM)
+
+Call deterministic Chinese lunar calendar, 2027 Ding-Wei (Fire Goat) annual profile, and zodiac compatibility endpoints directly from browsers, bots, or scripts with zero authentication and `Access-Control-Allow-Origin: *`:
+
+- **2027 Lunar & Tai Sui Profile**: `GET https://tianji-ziwei-a26.pages.dev/api/v1/2027?birthDate=1994-06-15&lang=en` (supports `lang=en|zh-tw|zh-cn`; handles Lunar New Year rollover, Gan-Zhi, NaYin, Tai Sui relation, and 2027 Four Transformations)
+- **2027 Zodiac Compatibility**: `GET https://tianji-ziwei-a26.pages.dev/api/v1/compatibility?a=dragon&b=goat&lang=en` (supports all 12 zodiac slugs and `lang=en|zh-tw|zh-cn`; returns deterministic 2027 score, partnership dynamics, and communication guardrails)
+- **Machine-Readable Discovery**: [OpenAPI 3.1 (`openapi.json`)](https://tianji-ziwei-a26.pages.dev/openapi.json) · [RFC 9727 API Catalog (`/.well-known/api-catalog`)](https://tianji-ziwei-a26.pages.dev/.well-known/api-catalog) · [Interactive Docs & Embed Studio (`/embed/`)](https://tianji-ziwei-a26.pages.dev/embed/)
+
+```bash
+# 2027 Ding-Wei lunar profile, Tai Sui & Four Transformations JSON
+curl -sS "https://tianji-ziwei-a26.pages.dev/api/v1/2027?birthDate=1994-06-15&lang=en"
+
+# 2027 zodiac compatibility JSON (Dragon x Goat)
+curl -sS "https://tianji-ziwei-a26.pages.dev/api/v1/compatibility?a=dragon&b=goat&lang=en"
 ```
 
 ## Glama MCP Server
@@ -181,7 +197,9 @@ git clone https://github.com/xuejinwei97/tianji-ziwei-skill.git ~/.agents/skills
 cd ~/.agents/skills/tianji-ziwei && npm install && npm run build
 ```
 
-## Embed Dynamic Daily Pillar Badge in Your GitHub Profile README
+## Embed Dynamic Daily Pillar Badge & Notion 2027 Widget
+
+### 1. GitHub Profile README Daily Pillar SVG Badge
 
 Display the live daily Chinese Heavenly Stem & Earthly Branch pillar, solar term, and dominant Five Element as a deterministic SVG widget—no API key required, updated daily, with `?lang=zh-cn|zh-tw|en` and `?theme=dark|light`. Interactive configurator: [tianji-ziwei-a26.pages.dev/embed/](https://tianji-ziwei-a26.pages.dev/embed/).
 
@@ -191,6 +209,24 @@ Display the live daily Chinese Heavenly Stem & Earthly Branch pillar, solar term
 
 <!-- Default (Simplified Chinese, Dark theme) -->
 [![Tianji Ziwei Daily Pillar](https://tianji-ziwei-a26.pages.dev/api/badge/daily.svg)](https://tianji-ziwei-a26.pages.dev/embed/)
+```
+
+### 2. Notion / Blog Interactive 2027 Widget (`/embed/2027-widget/`)
+
+Zero-dependency interactive 2027 Chinese lunar zodiac & Tai Sui lookup widget built for Notion pages, dashboards, and blogs (`theme=dark|light`, `lang=en|zh-tw|zh-cn`):
+
+- **Notion one-step embed**: Type `/embed` in any Notion page and paste `https://tianji-ziwei-a26.pages.dev/embed/2027-widget/?theme=dark&lang=en`.
+- **Blog / HTML `<iframe>` embed**:
+
+```html
+<iframe
+  src="https://tianji-ziwei-a26.pages.dev/embed/2027-widget/?theme=dark&lang=en"
+  width="100%"
+  height="360"
+  style="border:0;border-radius:16px;overflow:hidden;"
+  loading="lazy"
+  title="Tianji Ziwei 2027 Interactive Widget"
+></iframe>
 ```
 
 ## Live Web Tools & Multilingual Portals

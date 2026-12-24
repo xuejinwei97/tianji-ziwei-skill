@@ -34,7 +34,7 @@
 | **2027 紫微双人合盘** | 双人命盘宫位互补与 2027 流年协同速测 | [tianji-ziwei-a26.pages.dev/hepan/](https://tianji-ziwei-a26.pages.dev/hepan/) |
 | **繁體中文（港台新馬）** | 繁體線上排盤、[2027 運勢](https://tianji-ziwei-a26.pages.dev/zh-tw/2027/)、[陽宅 64 卦](https://tianji-ziwei-a26.pages.dev/zh-tw/yangzhai/)、[雙人合盤](https://tianji-ziwei-a26.pages.dev/zh-tw/hepan/) | [tianji-ziwei-a26.pages.dev/zh-tw/](https://tianji-ziwei-a26.pages.dev/zh-tw/) |
 | **English Portal** | Interactive Zi Wei Dou Shu, [2027 Forecast](https://tianji-ziwei-a26.pages.dev/en/2027/), [Feng Shui 64-Hexagram](https://tianji-ziwei-a26.pages.dev/en/fengshui/) | [tianji-ziwei-a26.pages.dev/en/](https://tianji-ziwei-a26.pages.dev/en/) |
-| **动态 SVG 挂件生成器** | 每日干支 / 节气 / 五行动态徽章（支持 `zh-cn` / `zh-tw` / `en`） | [tianji-ziwei-a26.pages.dev/embed/](https://tianji-ziwei-a26.pages.dev/embed/) |
+| **动态 SVG 挂件 & Notion Widget** | 每日干支 SVG 徽章、2027 交互式 Notion Widget 与公开 JSON API 文档 | [tianji-ziwei-a26.pages.dev/embed/](https://tianji-ziwei-a26.pages.dev/embed/) |
 
 ---
 
@@ -85,6 +85,24 @@ curl -sS -X POST "https://tianji-ziwei-a26.pages.dev/mcp" \
   -H "Content-Type: application/json" \
   -H "Accept: application/json, text/event-stream" \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"get_2027_annual_focus","arguments":{"birthYear":1995}}}'
+```
+
+---
+
+## Zero-Auth Public JSON API（443 端口零鉴权公开 JSON API）
+
+面向前端页面、Bot、Raycast / 快捷指令与第三方应用的**纯确定性、零 LLM、免鉴权、CORS `*`** 公开 JSON API（Cloudflare Pages 443 端口边缘托管）：
+
+- **2027 丁未年历法与太岁/四化快照**：`GET https://tianji-ziwei-a26.pages.dev/api/v1/2027?birthDate=1994-06-15&lang=en`（支持 `lang=zh-cn|zh-tw|en`，自动按正月初一校正农历年份、输出干支纳音、2027 丁未年太岁关系与流年四化）
+- **2027 生肖双人配对接口**：`GET https://tianji-ziwei-a26.pages.dev/api/v1/compatibility?a=dragon&b=goat&lang=en`（支持 12 生肖 slug 与 `lang=zh-cn|zh-tw|en`，返回 2027 丁未年协同评分、伴侣/合作建议与巨门化忌沟通避坑提示）
+- **机器可读规范**：[OpenAPI 3.1 (`openapi.json`)](https://tianji-ziwei-a26.pages.dev/openapi.json) · [RFC 9727 API Catalog (`/.well-known/api-catalog`)](https://tianji-ziwei-a26.pages.dev/.well-known/api-catalog) · [交互式文档与挂件工坊 (`/embed/`)](https://tianji-ziwei-a26.pages.dev/embed/)
+
+```bash
+# 查询 1994-06-15 的 2027 丁未年农历干支、太岁与四化 JSON
+curl -sS "https://tianji-ziwei-a26.pages.dev/api/v1/2027?birthDate=1994-06-15&lang=en"
+
+# 查询 Dragon × Goat 的 2027 丁未年双人配对 JSON
+curl -sS "https://tianji-ziwei-a26.pages.dev/api/v1/compatibility?a=dragon&b=goat&lang=en"
 ```
 
 ---
@@ -268,7 +286,9 @@ console.log(yangzhai.hexagram.name, yangzhai.isProperPosition);
 
 ---
 
-## Embed Dynamic Daily Pillar Badge in Your GitHub Profile README
+## Embed Dynamic Daily Pillar Badge & Notion 2027 Widget
+
+### 1. GitHub Profile README 动态每日干支 SVG 挂件
 
 实时展示当日干支、节气与当令五行的确定性动态 SVG 挂件——零 API Key、免费免注册、自动按日更新，支持 `lang`（`zh-cn` / `zh-tw` / `en`）与 `theme`（`dark` / `light`）参数。交互式预览与定制生成器：[tianji-ziwei-a26.pages.dev/embed/](https://tianji-ziwei-a26.pages.dev/embed/)。
 
@@ -280,6 +300,24 @@ console.log(yangzhai.hexagram.name, yangzhai.isProperPosition);
 
 <!-- English / Light theme example -->
 [![Tianji Ziwei Daily Pillar](https://tianji-ziwei-a26.pages.dev/api/badge/daily.svg?lang=en&theme=light)](https://tianji-ziwei-a26.pages.dev/embed/)
+```
+
+### 2. Notion / 博客交互式 2027 流年小组件（`/embed/2027-widget/`）
+
+专为 Notion、个人主页与博客设计的零依赖交互式 2027 丁未年历法 / 太岁 / 生肖查询 Widget，支持 `theme=dark|light` 与 `lang=zh-cn|zh-tw|en`：
+
+- **Notion 一键嵌入**：在任意 Notion 页面输入 `/embed`，粘贴 `https://tianji-ziwei-a26.pages.dev/embed/2027-widget/?theme=dark&lang=zh-cn`（英文版改为 `lang=en`）即可实时交互。
+- **网页 / 博客 `<iframe>` 嵌入**：
+
+```html
+<iframe
+  src="https://tianji-ziwei-a26.pages.dev/embed/2027-widget/?theme=dark&lang=zh-cn"
+  width="100%"
+  height="360"
+  style="border:0;border-radius:16px;overflow:hidden;"
+  loading="lazy"
+  title="Tianji Ziwei 2027 Interactive Widget"
+></iframe>
 ```
 
 ---
