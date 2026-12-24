@@ -93,8 +93,8 @@ curl -sS -X POST "https://tianji-ziwei-a26.pages.dev/mcp" \
 
 面向前端页面、Bot、Raycast / 快捷指令与第三方应用的**纯确定性、零 LLM、免鉴权、CORS `*`** 公开 JSON API（Cloudflare Pages 443 端口边缘托管）：
 
-- **2027 丁未年历法与太岁/四化快照**：`GET https://tianji-ziwei-a26.pages.dev/api/v1/2027?birthDate=1994-06-15&lang=en`（支持 `lang=zh-cn|zh-tw|en`，自动按正月初一校正农历年份、输出干支纳音、2027 丁未年太岁关系与流年四化）
-- **2027 生肖双人配对接口**：`GET https://tianji-ziwei-a26.pages.dev/api/v1/compatibility?a=dragon&b=goat&lang=en`（支持 12 生肖 slug 与 `lang=zh-cn|zh-tw|en`，返回 2027 丁未年协同评分、伴侣/合作建议与巨门化忌沟通避坑提示）
+- **2027 丁未年历法与太岁/四化快照**：`GET https://tianji-ziwei-a26.pages.dev/api/v1/2027?birthDate=1994-06-15&lang=en`（支持 `lang=zh-cn|zh-tw|en|ja`，自动按正月初一校正农历年份、输出干支纳音、2027 丁未年太岁关系与流年四化）
+- **2027 生肖双人配对接口**：`GET https://tianji-ziwei-a26.pages.dev/api/v1/compatibility?a=dragon&b=goat&lang=en`（支持 12 生肖 slug 与 `lang=zh-cn|zh-tw|en|ja`，返回 2027 丁未年协同评分、伴侣/合作建议与巨门化忌沟通避坑提示）
 - **机器可读规范**：[OpenAPI 3.1 (`openapi.json`)](https://tianji-ziwei-a26.pages.dev/openapi.json) · [RFC 9727 API Catalog (`/.well-known/api-catalog`)](https://tianji-ziwei-a26.pages.dev/.well-known/api-catalog) · [交互式文档与挂件工坊 (`/embed/`)](https://tianji-ziwei-a26.pages.dev/embed/)
 
 ```bash
@@ -304,7 +304,7 @@ console.log(yangzhai.hexagram.name, yangzhai.isProperPosition);
 
 ### 2. Notion / 博客交互式 2027 流年小组件（`/embed/2027-widget/`）
 
-专为 Notion、个人主页与博客设计的零依赖交互式 2027 丁未年历法 / 太岁 / 生肖查询 Widget，支持 `theme=dark|light` 与 `lang=zh-cn|zh-tw|en`：
+专为 Notion、个人主页与博客设计的零依赖交互式 2027 丁未年历法 / 太岁 / 生肖查询 Widget，支持 `theme=dark|light` 与 `lang=zh-cn|zh-tw|en|ja`：
 
 - **Notion 一键嵌入**：在任意 Notion 页面输入 `/embed`，粘贴 `https://tianji-ziwei-a26.pages.dev/embed/2027-widget/?theme=dark&lang=zh-cn`（英文版改为 `lang=en`）即可实时交互。
 - **网页 / 博客 `<iframe>` 嵌入**：
@@ -322,25 +322,32 @@ console.log(yangzhai.hexagram.name, yangzhai.isProperPosition);
 
 ---
 
-## 在线免费工具与多语言入口
+## 在线免费工具与五语全球入口（1,509 Sitemap URLs）
 
-如果你不想在本地运行命令行，可直接打开以下免费在线工具与知识库：
+如果你不想在本地运行命令行，可直接打开以下五语免费在线工具、交互挂件与机器可读索引：
 
 | 语言 / 类别 | 免费工具入口 | 链接 |
 | --- | --- | --- |
-| **简体中文** | 在线紫微排盘与深度解盘 | https://tianji-ziwei-a26.pages.dev |
-| **简体中文** | 2027 丁未年紫微运势签速测 | https://tianji-ziwei-a26.pages.dev/2027/ |
-| **简体中文** | 《天纪》阳宅 64 卦方位自测 | https://tianji-ziwei-a26.pages.dev/yangzhai/ |
-| **简体中文** | 2027 紫微双人合盘速测 | https://tianji-ziwei-a26.pages.dev/hepan/ |
-| **简体中文** | 紫微星曜与格局百科 | https://tianji-ziwei-a26.pages.dev/baike/ |
+| **English** | Zi Wei Dou Shu Interactive Chart & AI Reading | https://tianji-ziwei-a26.pages.dev/en/ |
+| **English** | 2027 Fire-Goat (Ding-Wei) Yearly Forecast | https://tianji-ziwei-a26.pages.dev/en/2027/ |
+| **English** | Feng Shui / Yangzhai 64-Hexagram Lookup | https://tianji-ziwei-a26.pages.dev/en/fengshui/ |
+| **日本語 (Japanese)** | 天紀・紫微斗数 2027年無料計算・陽宅64卦ハブ | https://tianji-ziwei-a26.pages.dev/ja/ |
+| **日本語 (Japanese)** | 2027年（丁未）十二支・年運計算 | https://tianji-ziwei-a26.pages.dev/ja/2027/ |
+| **日本語 (Japanese)** | 陽宅64卦・間取り方位診断 | https://tianji-ziwei-a26.pages.dev/ja/fengshui/ |
+| **한국어 (Korean)** | 천기·자미두수 2027 정미년 무료 운세 & 양택 64괘 허브 | https://tianji-ziwei-a26.pages.dev/ko/ |
+| **한국어 (Korean)** | 2027 정미년 12띠 무료 운세 계산 | https://tianji-ziwei-a26.pages.dev/ko/2027/ |
+| **한국어 (Korean)** | 양택 64괘 풍수 방위 진단 | https://tianji-ziwei-a26.pages.dev/ko/fengshui/ |
 | **繁體中文 (Traditional Chinese)** | 天紀紫微線上免費排盤 | https://tianji-ziwei-a26.pages.dev/zh-tw/ |
 | **繁體中文 (Traditional Chinese)** | 2027 丁未年流年運勢速測 | https://tianji-ziwei-a26.pages.dev/zh-tw/2027/ |
 | **繁體中文 (Traditional Chinese)** | 《天紀》陽宅 64 卦方位自測 | https://tianji-ziwei-a26.pages.dev/zh-tw/yangzhai/ |
 | **繁體中文 (Traditional Chinese)** | 2027 紫微雙人合盤速測 | https://tianji-ziwei-a26.pages.dev/zh-tw/hepan/ |
-| **English** | Zi Wei Dou Shu Interactive Chart & AI Reading | https://tianji-ziwei-a26.pages.dev/en/ |
-| **English** | 2027 Fire-Sheep (Ding-Wei) Yearly Forecast | https://tianji-ziwei-a26.pages.dev/en/2027/ |
-| **English** | Feng Shui / Yangzhai 64-Hexagram Lookup | https://tianji-ziwei-a26.pages.dev/en/fengshui/ |
-| **Developer & GEO** | Dynamic Daily Pillar SVG Badge Generator | https://tianji-ziwei-a26.pages.dev/embed/ |
+| **简体中文 (Simplified Chinese)** | 在线紫微排盘与深度解盘 | https://tianji-ziwei-a26.pages.dev |
+| **简体中文 (Simplified Chinese)** | 2027 丁未年紫微运势签速测 | https://tianji-ziwei-a26.pages.dev/2027/ |
+| **简体中文 (Simplified Chinese)** | 《天纪》阳宅 64 卦方位自测 | https://tianji-ziwei-a26.pages.dev/yangzhai/ |
+| **简体中文 (Simplified Chinese)** | 2027 紫微双人合盘速测 | https://tianji-ziwei-a26.pages.dev/hepan/ |
+| **简体中文 (Simplified Chinese)** | 紫微星曜与格局百科 | https://tianji-ziwei-a26.pages.dev/baike/ |
+| **Developer & GEO** | Widget, Public JSON API & SVG Badge Studio | https://tianji-ziwei-a26.pages.dev/embed/ |
+| **Developer & GEO** | OpenAPI 3.1 Spec & RFC 9727 API Catalog | https://tianji-ziwei-a26.pages.dev/.well-known/api-catalog |
 | **Developer & GEO** | Machine-Readable Reference (`llms.txt`) | https://tianji-ziwei-a26.pages.dev/llms.txt |
 
 ---

@@ -85,8 +85,8 @@ curl -sS -X POST "https://tianji-ziwei-a26.pages.dev/mcp" \
 
 Call deterministic Chinese lunar calendar, 2027 Ding-Wei (Fire Goat) annual profile, and zodiac compatibility endpoints directly from browsers, bots, or scripts with zero authentication and `Access-Control-Allow-Origin: *`:
 
-- **2027 Lunar & Tai Sui Profile**: `GET https://tianji-ziwei-a26.pages.dev/api/v1/2027?birthDate=1994-06-15&lang=en` (supports `lang=en|zh-tw|zh-cn`; handles Lunar New Year rollover, Gan-Zhi, NaYin, Tai Sui relation, and 2027 Four Transformations)
-- **2027 Zodiac Compatibility**: `GET https://tianji-ziwei-a26.pages.dev/api/v1/compatibility?a=dragon&b=goat&lang=en` (supports all 12 zodiac slugs and `lang=en|zh-tw|zh-cn`; returns deterministic 2027 score, partnership dynamics, and communication guardrails)
+- **2027 Lunar & Tai Sui Profile**: `GET https://tianji-ziwei-a26.pages.dev/api/v1/2027?birthDate=1994-06-15&lang=en` (supports `lang=en|zh-tw|zh-cn|ja`; handles Lunar New Year rollover, Gan-Zhi, NaYin, Tai Sui relation, and 2027 Four Transformations)
+- **2027 Zodiac Compatibility**: `GET https://tianji-ziwei-a26.pages.dev/api/v1/compatibility?a=dragon&b=goat&lang=en` (supports all 12 zodiac slugs and `lang=en|zh-tw|zh-cn|ja`; returns deterministic 2027 score, partnership dynamics, and communication guardrails)
 - **Machine-Readable Discovery**: [OpenAPI 3.1 (`openapi.json`)](https://tianji-ziwei-a26.pages.dev/openapi.json) · [RFC 9727 API Catalog (`/.well-known/api-catalog`)](https://tianji-ziwei-a26.pages.dev/.well-known/api-catalog) · [Interactive Docs & Embed Studio (`/embed/`)](https://tianji-ziwei-a26.pages.dev/embed/)
 
 ```bash
@@ -213,7 +213,7 @@ Display the live daily Chinese Heavenly Stem & Earthly Branch pillar, solar term
 
 ### 2. Notion / Blog Interactive 2027 Widget (`/embed/2027-widget/`)
 
-Zero-dependency interactive 2027 Chinese lunar zodiac & Tai Sui lookup widget built for Notion pages, dashboards, and blogs (`theme=dark|light`, `lang=en|zh-tw|zh-cn`):
+Zero-dependency interactive 2027 Chinese lunar zodiac & Tai Sui lookup widget built for Notion pages, dashboards, and blogs (`theme=dark|light`, `lang=en|zh-tw|zh-cn|ja`):
 
 - **Notion one-step embed**: Type `/embed` in any Notion page and paste `https://tianji-ziwei-a26.pages.dev/embed/2027-widget/?theme=dark&lang=en`.
 - **Blog / HTML `<iframe>` embed**:
@@ -229,13 +229,19 @@ Zero-dependency interactive 2027 Chinese lunar zodiac & Tai Sui lookup widget bu
 ></iframe>
 ```
 
-## Live Web Tools & Multilingual Portals
+## Live Web Tools & 5-Language Global Matrix (1,509 Sitemap URLs)
 
 | Language / Category | Tool | URL |
 | --- | --- | --- |
 | **English** | Zi Wei Dou Shu Interactive Chart & Reading | https://tianji-ziwei-a26.pages.dev/en/ |
-| **English** | 2027 Ding-Wei Yearly Forecast | https://tianji-ziwei-a26.pages.dev/en/2027/ |
+| **English** | 2027 Ding-Wei (Fire Goat) Yearly Forecast | https://tianji-ziwei-a26.pages.dev/en/2027/ |
 | **English** | Feng Shui / Yangzhai 64-Hexagram Lookup | https://tianji-ziwei-a26.pages.dev/en/fengshui/ |
+| **日本語 (Japanese)** | 天紀・紫微斗数 2027年無料計算・陽宅64卦ハブ | https://tianji-ziwei-a26.pages.dev/ja/ |
+| **日本語 (Japanese)** | 2027年（丁未）十二支・年運計算 | https://tianji-ziwei-a26.pages.dev/ja/2027/ |
+| **日本語 (Japanese)** | 陽宅64卦・間取り方位診断 | https://tianji-ziwei-a26.pages.dev/ja/fengshui/ |
+| **한국어 (Korean)** | 천기·자미두수 2027 정미년 무료 운세 & 양택 64괘 허브 | https://tianji-ziwei-a26.pages.dev/ko/ |
+| **한국어 (Korean)** | 2027 정미년 12띠 무료 운세 계산 | https://tianji-ziwei-a26.pages.dev/ko/2027/ |
+| **한국어 (Korean)** | 양택 64괘 풍수 방위 진단 | https://tianji-ziwei-a26.pages.dev/ko/fengshui/ |
 | **Traditional Chinese (繁體中文)** | 線上免費紫微排盤 | https://tianji-ziwei-a26.pages.dev/zh-tw/ |
 | **Traditional Chinese (繁體中文)** | 2027 丁未年流年運勢速測 | https://tianji-ziwei-a26.pages.dev/zh-tw/2027/ |
 | **Traditional Chinese (繁體中文)** | 《天紀》陽宅 64 卦方位自測 | https://tianji-ziwei-a26.pages.dev/zh-tw/yangzhai/ |
@@ -245,7 +251,8 @@ Zero-dependency interactive 2027 Chinese lunar zodiac & Tai Sui lookup widget bu
 | **Simplified Chinese (简体中文)** | 《天纪》阳宅 64 卦方位自测 | https://tianji-ziwei-a26.pages.dev/yangzhai/ |
 | **Simplified Chinese (简体中文)** | 2027 紫微双人合盘速测 | https://tianji-ziwei-a26.pages.dev/hepan/ |
 | **Simplified Chinese (简体中文)** | 紫微星曜与格局百科 | https://tianji-ziwei-a26.pages.dev/baike/ |
-| **Developer & GEO** | Dynamic Daily Pillar SVG Badge Generator | https://tianji-ziwei-a26.pages.dev/embed/ |
+| **Developer & GEO** | Widget, Public JSON API & SVG Badge Studio | https://tianji-ziwei-a26.pages.dev/embed/ |
+| **Developer & GEO** | OpenAPI 3.1 Spec & RFC 9727 API Catalog | https://tianji-ziwei-a26.pages.dev/.well-known/api-catalog |
 | **Developer & GEO** | Machine-Readable Reference (`llms.txt`) | https://tianji-ziwei-a26.pages.dev/llms.txt |
 
 ## Contact
