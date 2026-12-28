@@ -19,6 +19,11 @@ A deterministic, strict-TypeScript **3-Layer Ziwei Doushu (紫微斗数) chart e
 
 > 🎨 Customize language (`en` / `zh-tw` / `zh-cn`) and theme (`dark` / `light`) for your GitHub Profile README at [tianji-ziwei-a26.pages.dev/embed/](https://tianji-ziwei-a26.pages.dev/embed/).
 
+## 2027 Fire Goat (Ding Wei) Authoritative Almanac
+
+- **Reference Table (Calendar, Four Transformations, Tai Sui & 1986–1991 China DST)**: [docs/2027-fire-goat-almanac-en.md](./docs/2027-fire-goat-almanac-en.md) · [中文版](./docs/2027-almanac-zh.md)
+- **Live Interactive Tools**: [2027 Zodiac Ranking](https://tianji-ziwei-a26.pages.dev/en/2027-ranking/) · [2027 Tai Sui Clashing Signs](https://tianji-ziwei-a26.pages.dev/en/2027-tai-sui/) · [2027 Forecast](https://tianji-ziwei-a26.pages.dev/en/2027/) · [January 2027 Horoscope](https://tianji-ziwei-a26.pages.dev/en/2027/january/)
+
 ## Try Free Live Web Tools
 
 Zero install, no sign-up required — instant browser-side deterministic charts & calculators in English, Traditional Chinese, and Simplified Chinese:

@@ -34,6 +34,7 @@
 | **2027 紫微双人合盘** | 双人命盘宫位互补与 2027 流年协同速测 | [tianji-ziwei-a26.pages.dev/hepan/](https://tianji-ziwei-a26.pages.dev/hepan/) |
 | **繁體中文（港台新馬）** | 繁體線上排盤、[2027 運勢](https://tianji-ziwei-a26.pages.dev/zh-tw/2027/)、[陽宅 64 卦](https://tianji-ziwei-a26.pages.dev/zh-tw/yangzhai/)、[雙人合盤](https://tianji-ziwei-a26.pages.dev/zh-tw/hepan/) | [tianji-ziwei-a26.pages.dev/zh-tw/](https://tianji-ziwei-a26.pages.dev/zh-tw/) |
 | **English Portal** | Interactive Zi Wei Dou Shu, [2027 Forecast](https://tianji-ziwei-a26.pages.dev/en/2027/), [Feng Shui 64-Hexagram](https://tianji-ziwei-a26.pages.dev/en/fengshui/) | [tianji-ziwei-a26.pages.dev/en/](https://tianji-ziwei-a26.pages.dev/en/) |
+| **2027 犯太岁 & 生肖排行权威表** | 2027 丁未年立春 vs 正月初一换年、四化、四大犯太岁与 1986–1991 夏令时校时表 | [中文权威表](./docs/2027-almanac-zh.md) · [在线犯太岁](https://tianji-ziwei-a26.pages.dev/2027-taisui/) · [生肖排行](https://tianji-ziwei-a26.pages.dev/2027-ranking/) |
 | **动态 SVG 挂件 & Notion Widget** | 每日干支 SVG 徽章、2027 交互式 Notion Widget 与公开 JSON API 文档 | [tianji-ziwei-a26.pages.dev/embed/](https://tianji-ziwei-a26.pages.dev/embed/) |
 
 ---
