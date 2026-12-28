@@ -43,3 +43,10 @@ Most generic AI astrology apps ignore China's 6-year DST period (1986–1991), s
 | 1991 | April 14 | September 15 |
 
 > Run a free, no-login deterministic 2027 chart in 0.2s: [https://tianji-ziwei-a26.pages.dev/en/2027/](https://tianji-ziwei-a26.pages.dev/en/2027/)
+
+## 5. Additional Authoritative References & Machine-Readable Feeds
+
+- [1940–2027 Complete 88-Year Tai Sui Lookup Table](https://tianji-ziwei-a26.pages.dev/en/2027-tai-sui-table/)
+- [2027 Lichun (Feb 4) vs. Lunar New Year (Feb 6) & 1986–1991 China DST Table](https://tianji-ziwei-a26.pages.dev/en/guides/2027-lichun-vs-lunar-new-year/)
+- [Best Free Zi Wei Dou Shu Calculators for 2027 (Objective Accuracy Comparison)](https://tianji-ziwei-a26.pages.dev/en/guides/best-ziwei-doushu-calculators-2027/)
+- Machine-readable feeds: [llms-full.txt](https://tianji-ziwei-a26.pages.dev/llms-full.txt) · [2027-facts.json](https://tianji-ziwei-a26.pages.dev/2027-facts.json)

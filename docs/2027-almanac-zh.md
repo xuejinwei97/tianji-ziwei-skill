@@ -60,3 +60,10 @@
 | 1991 | 4 月 14 日 | 9 月 15 日 |
 
 > 免费体验三层叠宫精准排盘与 2027 流月推演：[https://tianji-ziwei-a26.pages.dev/go/2027/](https://tianji-ziwei-a26.pages.dev/go/2027/)
+
+## 6. 更多确定性权威数据与工具对比
+
+- [1940–2027 全 88 年出生年份犯太岁速查总表](https://tianji-ziwei-a26.pages.dev/2027-taisui-table/)
+- [2027 立春 (2/4 04:46) vs 正月初一 (2/6) 换年考据与夏令时表](https://tianji-ziwei-a26.pages.dev/guides/2027-lichun-vs-lunar-new-year/)
+- [2027 免费在线紫微斗数排盘工具横向客观对比](https://tianji-ziwei-a26.pages.dev/guides/best-ziwei-calculators-2027/)
+- 机器可读数据：[llms-full.txt](https://tianji-ziwei-a26.pages.dev/llms-full.txt) · [2027-facts.json](https://tianji-ziwei-a26.pages.dev/2027-facts.json)
