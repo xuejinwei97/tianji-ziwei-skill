@@ -8,7 +8,7 @@
 | Astrology System | Exact Transition (UTC+8) | Calendar Note |
 | --- | --- | --- |
 | **Zi Wei Dou Shu (Purple Star Astrology)** | **February 6, 2027 (Lunar New Year / Zhengyue Day 1)** | Standard lunar-year boundary used by Tianji Ziwei |
-| **BaZi / Four Pillars (Solar Term)** | **February 4, 2027, 04:46 UTC+8 (Lichun / Start of Spring)** | Births on Feb 4–5 sit in the 48-hour seam between Fire Horse and Fire Goat |
+| **BaZi / Four Pillars (Solar Term)** | **February 4, 2027, 09:46 UTC+8 (Lichun / Start of Spring)** | Births on Feb 4–5 sit in the 48-hour seam between Fire Horse and Fire Goat |
 | **Stem & Branch** | **Ding Wei (丁未) — Year of the Fire Goat** | Annual Tai Sui resides in the Wei (Goat) Palace |
 
 ## 2. 2027 Ding Wei Four Transformations (Si Hua / 四化)
@@ -28,6 +28,8 @@
 | **Ox (Chou)** | **Direct Clash (Chou-Wei Clash)** | 1949, 1961, 1973, 1985, 1997, 2009, 2021 | Career/location/partnership shifts; initiate structured change early and keep 6 months liquid runway | [Ox 2027 Guide](https://tianji-ziwei-a26.pages.dev/en/2027-tai-sui/ox/) |
 | **Rat (Zi)** | **Harm Tai Sui (Zi-Wei Harm)** | 1948, 1960, 1972, 1984, 1996, 2008, 2020 | Hidden friction & verbal misunderstandings; document milestones, scopes, and payment splits in writing | [Rat 2027 Guide](https://tianji-ziwei-a26.pages.dev/en/2027-tai-sui/rat/) |
 | **Dog (Xu)** | **Break / Penalty Tai Sui (Wei-Xu Penalty)** | 1946, 1958, 1970, 1982, 1994, 2006, 2018 | Perfectionist standoffs & favor-based financial leakage; enforce firm written boundaries | [Dog 2027 Guide](https://tianji-ziwei-a26.pages.dev/en/2027-tai-sui/dog/) |
+
+> **School Note**: The table above covers the 4 primary Tai Sui signs (Goat, Ox, Rat, Dog). Some broader folk traditions also note **Dragon (Chen-Wei minor break)** as a mild secondary tension.
 
 ## 4. 1986–1991 China Daylight Saving Time (DST) Chart Accuracy Table
 
