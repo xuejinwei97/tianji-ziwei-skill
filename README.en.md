@@ -5,24 +5,48 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6.svg)](./tsconfig.json)
 [![Listed in Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/badge.svg)](https://github.com/Sagargupta16/awesome-mcp-servers)
 [![Glama MCP Server](https://glama.ai/mcp/servers/xuejinwei97/tianji-ziwei-skill/badges/score.svg)](https://glama.ai/mcp/servers/xuejinwei97/tianji-ziwei-skill)
-
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-xuejinwei97-tianji-ziwei-skill-f6c096cb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-xuejinwei97-tianji-ziwei-skill-f6c096cb)
 
-[![Tianji Ziwei Daily Pillar](https://ai-al-www.u4232816.nyat.app:49906/api/badge/daily.svg?lang=en)](https://tianji-ziwei-a26.pages.dev/embed/)
+[中文文档](./README.md) | [English Web App](https://tianji-ziwei-a26.pages.dev/en/) | [2027 Forecast](https://tianji-ziwei-a26.pages.dev/en/2027/) | [繁體中文](https://tianji-ziwei-a26.pages.dev/zh-tw/) | [Daily SVG Badge](https://tianji-ziwei-a26.pages.dev/embed/) | [Afdian Support](https://afdian.com/a/tianjistudio) | [Pricing](https://tianji-ziwei-a26.pages.dev/en/pricing/) | [llms.txt](https://tianji-ziwei-a26.pages.dev/llms.txt)
 
-[中文文档](./README.md) | [English Web App](https://tianji-ziwei-a26.pages.dev/en/) | [繁體中文](https://tianji-ziwei-a26.pages.dev/zh-tw/) | [Daily SVG Badge](https://tianji-ziwei-a26.pages.dev/embed/) | [Ziwei Encyclopedia](https://tianji-ziwei-a26.pages.dev/baike/) | [llms.txt](https://tianji-ziwei-a26.pages.dev/llms.txt)
+> ⭐ Find this deterministic calendar/chart engine useful? Please **Star** the repo! You can also support development via [Afdian](https://afdian.com/a/tianjistudio) (sponsorship & AI reading credit packs).
 
-A deterministic, strict-TypeScript **3-Layer Ziwei Doushu (紫微斗数) chart engine** and **Tianji Yangzhai (《天纪》阳宅) 64-hexagram lookup** CLI, SDK, **Zero-Install Remote Streamable HTTP MCP Server (Port 443)**, **Zero-Dependency STDIO MCP Server**, **Native DeepSeek Harness (DSH / Cordis) Plugin**, and cross-agent Skill (compatible with **Claude, Cursor, Windsurf, Cherry Studio, Open WebUI, DeepSeek Harness, Cline, Codex, Antigravity, and OpenClaw**).
+A deterministic, strict-TypeScript **3-Layer Ziwei Doushu (紫微斗数) chart engine** and **Tianji Yangzhai (《天纪》阳宅) 64-hexagram lookup** CLI, SDK, **Zero-Install Remote Streamable HTTP MCP Server (Port 443)**, **A2A 1.0 Agent Endpoint**, **Zero-Dependency STDIO MCP Server**, **Native DeepSeek Harness (DSH / Cordis) Plugin**, and cross-agent Skill (compatible with **Cherry Studio, Claude Desktop, Claude Code, Cursor, Windsurf, LobeHub, Open WebUI, DeepChat, DeepSeek Harness, Cline, Codex, Antigravity, and OpenClaw**).
+
+### Live Dynamic SVG Widget Preview (Auto-Updated Daily, Zero API Key)
+
+[![Tianji Ziwei Daily Pillar (EN Light)](https://tianji-ziwei-a26.pages.dev/api/badge/daily.svg?lang=en&theme=light)](https://tianji-ziwei-a26.pages.dev/embed/)
+[![Tianji Ziwei Daily Pillar (ZH Dark)](https://tianji-ziwei-a26.pages.dev/api/badge/daily.svg)](https://tianji-ziwei-a26.pages.dev/embed/)
+
+> 🎨 Customize language (`en` / `zh-tw` / `zh-cn`) and theme (`dark` / `light`) for your GitHub Profile README at [tianji-ziwei-a26.pages.dev/embed/](https://tianji-ziwei-a26.pages.dev/embed/).
+
+## 2027 Fire Goat (Ding Wei) Authoritative Almanac
+
+- **Reference Table (Calendar, Four Transformations, Tai Sui & 1986–1991 China DST)**: [docs/2027-fire-goat-almanac-en.md](./docs/2027-fire-goat-almanac-en.md) · [中文版](./docs/2027-almanac-zh.md)
+- **Live Interactive Tools**: [2027 Zodiac Ranking](https://tianji-ziwei-a26.pages.dev/en/2027-ranking/) · [2027 Tai Sui Clashing Signs](https://tianji-ziwei-a26.pages.dev/en/2027-tai-sui/) · [2027 Forecast](https://tianji-ziwei-a26.pages.dev/en/2027/) · [January 2027 Horoscope](https://tianji-ziwei-a26.pages.dev/en/2027/january/)
+
+## Try Free Live Web Tools
+
+Zero install, no sign-up required — instant browser-side deterministic charts & calculators in English, Traditional Chinese, and Simplified Chinese:
+
+| Portal / Tool | What It Does | Free Live Link |
+| --- | --- | --- |
+| **English Interactive Chart** | 3-Layer Zi Wei Dou Shu chart & AI reading | [tianji-ziwei-a26.pages.dev/en/](https://tianji-ziwei-a26.pages.dev/en/) |
+| **2027 Fire-Goat Forecast** | 2027 Ding-Wei annual Four Transformations focus | [tianji-ziwei-a26.pages.dev/en/2027/](https://tianji-ziwei-a26.pages.dev/en/2027/) |
+| **Feng Shui 64-Hexagram** | Family role × room direction King Wen hexagram lookup | [tianji-ziwei-a26.pages.dev/en/fengshui/](https://tianji-ziwei-a26.pages.dev/en/fengshui/) |
+| **繁體中文 (TW / HK / SG)** | 線上免費排盤、[2027 運勢](https://tianji-ziwei-a26.pages.dev/zh-tw/2027/)、[陽宅 64 卦](https://tianji-ziwei-a26.pages.dev/zh-tw/yangzhai/)、[雙人合盤](https://tianji-ziwei-a26.pages.dev/zh-tw/hepan/) | [tianji-ziwei-a26.pages.dev/zh-tw/](https://tianji-ziwei-a26.pages.dev/zh-tw/) |
+| **简体中文主站** | 在线排盘、[2027 运势](https://tianji-ziwei-a26.pages.dev/2027/)、[阳宅 64 卦](https://tianji-ziwei-a26.pages.dev/yangzhai/)、[合盘](https://tianji-ziwei-a26.pages.dev/hepan/) | [tianji-ziwei-a26.pages.dev](https://tianji-ziwei-a26.pages.dev) |
+| **Embed Studio & Public JSON API** | Daily SVG badges, Notion 2027 widget & zero-auth JSON API docs | [tianji-ziwei-a26.pages.dev/embed/](https://tianji-ziwei-a26.pages.dev/embed/) |
 
 ## Zero-Install Remote MCP (Streamable HTTP, Port 443)
 
 Connect immediately with zero local installation, no API key, and no authentication required. Hosted over HTTPS port 443 using the MCP Streamable HTTP transport (zero-LLM deterministic computation exposing `analyze_ziwei_chart`, `analyze_yangzhai_hexagram`, and `get_2027_annual_focus`):
 
-- **Remote MCP Endpoint**: `https://tianji-ziwei-a26.pages.dev/mcp`
-- **Transport**: Streamable HTTP (`POST`, HTTPS Port 443, Public / No Auth)
+- **Remote MCP Endpoint**: `https://tianji-ziwei-a26.pages.dev/mcp` (`POST`, Streamable HTTP, Port 443, No Auth)
+- **A2A v1.0 / v0.3 Endpoint**: `https://tianji-ziwei-a26.pages.dev/a2a` ([Agent Card](https://tianji-ziwei-a26.pages.dev/.well-known/agent-card.json))
 - **Official MCP Registry**: `io.github.xuejinwei97/tianji-ziwei-skill`
 
-### Claude / Cursor / Windsurf / Cherry Studio / Open WebUI
+### Cherry Studio / Cursor / Windsurf / LobeHub / Open WebUI
 
 ```json
 {
@@ -35,10 +59,48 @@ Connect immediately with zero local installation, no API key, and no authenticat
 }
 ```
 
-Or via Claude Code CLI:
+### Claude Code CLI
 
 ```bash
 claude mcp add --transport http tianji-ziwei https://tianji-ziwei-a26.pages.dev/mcp
+```
+
+### Claude Desktop (`claude_desktop_config.json`)
+
+```json
+{
+  "mcpServers": {
+    "tianji-ziwei": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://tianji-ziwei-a26.pages.dev/mcp"]
+    }
+  }
+}
+```
+
+### Quick `curl` Verification
+
+```bash
+curl -sS -X POST "https://tianji-ziwei-a26.pages.dev/mcp" \
+  -H "Content-Type: application/json" \
+  -H "Accept: application/json, text/event-stream" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"get_2027_annual_focus","arguments":{"birthYear":1995}}}'
+```
+
+## Zero-Auth Public JSON API (Port 443, CORS `*`, Zero-LLM)
+
+Call deterministic Chinese lunar calendar, 2027 Ding-Wei (Fire Goat) annual profile, and zodiac compatibility endpoints directly from browsers, bots, or scripts with zero authentication and `Access-Control-Allow-Origin: *`:
+
+- **2027 Lunar & Tai Sui Profile**: `GET https://tianji-ziwei-a26.pages.dev/api/v1/2027?birthDate=1994-06-15&lang=en` (supports `lang=en|zh-tw|zh-cn|ja`; handles Lunar New Year rollover, Gan-Zhi, NaYin, Tai Sui relation, and 2027 Four Transformations)
+- **2027 Zodiac Compatibility**: `GET https://tianji-ziwei-a26.pages.dev/api/v1/compatibility?a=dragon&b=goat&lang=en` (supports all 12 zodiac slugs and `lang=en|zh-tw|zh-cn|ja`; returns deterministic 2027 score, partnership dynamics, and communication guardrails)
+- **Machine-Readable Discovery**: [OpenAPI 3.1 (`openapi.json`)](https://tianji-ziwei-a26.pages.dev/openapi.json) · [RFC 9727 API Catalog (`/.well-known/api-catalog`)](https://tianji-ziwei-a26.pages.dev/.well-known/api-catalog) · [Interactive Docs & Embed Studio (`/embed/`)](https://tianji-ziwei-a26.pages.dev/embed/)
+
+```bash
+# 2027 Ding-Wei lunar profile, Tai Sui & Four Transformations JSON
+curl -sS "https://tianji-ziwei-a26.pages.dev/api/v1/2027?birthDate=1994-06-15&lang=en"
+
+# 2027 zodiac compatibility JSON (Dragon x Goat)
+curl -sS "https://tianji-ziwei-a26.pages.dev/api/v1/compatibility?a=dragon&b=goat&lang=en"
 ```
 
 ## Glama MCP Server
@@ -141,25 +203,51 @@ git clone https://github.com/xuejinwei97/tianji-ziwei-skill.git ~/.agents/skills
 cd ~/.agents/skills/tianji-ziwei && npm install && npm run build
 ```
 
-## Embed Dynamic Daily Pillar Badge in Your GitHub Profile README
+## Embed Dynamic Daily Pillar Badge & Notion 2027 Widget
+
+### 1. GitHub Profile README Daily Pillar SVG Badge
 
 Display the live daily Chinese Heavenly Stem & Earthly Branch pillar, solar term, and dominant Five Element as a deterministic SVG widget—no API key required, updated daily, with `?lang=zh-cn|zh-tw|en` and `?theme=dark|light`. Interactive configurator: [tianji-ziwei-a26.pages.dev/embed/](https://tianji-ziwei-a26.pages.dev/embed/).
 
 ```markdown
 <!-- English, Dark theme -->
-[![Tianji Ziwei Daily Pillar](https://ai-al-www.u4232816.nyat.app:49906/api/badge/daily.svg?lang=en)](https://tianji-ziwei-a26.pages.dev/embed/)
+[![Tianji Ziwei Daily Pillar](https://tianji-ziwei-a26.pages.dev/api/badge/daily.svg?lang=en)](https://tianji-ziwei-a26.pages.dev/embed/)
 
 <!-- Default (Simplified Chinese, Dark theme) -->
-[![Tianji Ziwei Daily Pillar](https://ai-al-www.u4232816.nyat.app:49906/api/badge/daily.svg)](https://tianji-ziwei-a26.pages.dev/embed/)
+[![Tianji Ziwei Daily Pillar](https://tianji-ziwei-a26.pages.dev/api/badge/daily.svg)](https://tianji-ziwei-a26.pages.dev/embed/)
 ```
 
-## Live Web Tools & Multilingual Portals
+### 2. Notion / Blog Interactive 2027 Widget (`/embed/2027-widget/`)
+
+Zero-dependency interactive 2027 Chinese lunar zodiac & Tai Sui lookup widget built for Notion pages, dashboards, and blogs (`theme=dark|light`, `lang=en|zh-tw|zh-cn|ja`):
+
+- **Notion one-step embed**: Type `/embed` in any Notion page and paste `https://tianji-ziwei-a26.pages.dev/embed/2027-widget/?theme=dark&lang=en`.
+- **Blog / HTML `<iframe>` embed**:
+
+```html
+<iframe
+  src="https://tianji-ziwei-a26.pages.dev/embed/2027-widget/?theme=dark&lang=en"
+  width="100%"
+  height="360"
+  style="border:0;border-radius:16px;overflow:hidden;"
+  loading="lazy"
+  title="Tianji Ziwei 2027 Interactive Widget"
+></iframe>
+```
+
+## Live Web Tools & 5-Language Global Matrix (1,509 Sitemap URLs)
 
 | Language / Category | Tool | URL |
 | --- | --- | --- |
 | **English** | Zi Wei Dou Shu Interactive Chart & Reading | https://tianji-ziwei-a26.pages.dev/en/ |
-| **English** | 2027 Ding-Wei Yearly Forecast | https://tianji-ziwei-a26.pages.dev/en/2027/ |
+| **English** | 2027 Ding-Wei (Fire Goat) Yearly Forecast | https://tianji-ziwei-a26.pages.dev/en/2027/ |
 | **English** | Feng Shui / Yangzhai 64-Hexagram Lookup | https://tianji-ziwei-a26.pages.dev/en/fengshui/ |
+| **日本語 (Japanese)** | 天紀・紫微斗数 2027年無料計算・陽宅64卦ハブ | https://tianji-ziwei-a26.pages.dev/ja/ |
+| **日本語 (Japanese)** | 2027年（丁未）十二支・年運計算 | https://tianji-ziwei-a26.pages.dev/ja/2027/ |
+| **日本語 (Japanese)** | 陽宅64卦・間取り方位診断 | https://tianji-ziwei-a26.pages.dev/ja/fengshui/ |
+| **한국어 (Korean)** | 천기·자미두수 2027 정미년 무료 운세 & 양택 64괘 허브 | https://tianji-ziwei-a26.pages.dev/ko/ |
+| **한국어 (Korean)** | 2027 정미년 12띠 무료 운세 계산 | https://tianji-ziwei-a26.pages.dev/ko/2027/ |
+| **한국어 (Korean)** | 양택 64괘 풍수 방위 진단 | https://tianji-ziwei-a26.pages.dev/ko/fengshui/ |
 | **Traditional Chinese (繁體中文)** | 線上免費紫微排盤 | https://tianji-ziwei-a26.pages.dev/zh-tw/ |
 | **Traditional Chinese (繁體中文)** | 2027 丁未年流年運勢速測 | https://tianji-ziwei-a26.pages.dev/zh-tw/2027/ |
 | **Traditional Chinese (繁體中文)** | 《天紀》陽宅 64 卦方位自測 | https://tianji-ziwei-a26.pages.dev/zh-tw/yangzhai/ |
@@ -169,7 +257,8 @@ Display the live daily Chinese Heavenly Stem & Earthly Branch pillar, solar term
 | **Simplified Chinese (简体中文)** | 《天纪》阳宅 64 卦方位自测 | https://tianji-ziwei-a26.pages.dev/yangzhai/ |
 | **Simplified Chinese (简体中文)** | 2027 紫微双人合盘速测 | https://tianji-ziwei-a26.pages.dev/hepan/ |
 | **Simplified Chinese (简体中文)** | 紫微星曜与格局百科 | https://tianji-ziwei-a26.pages.dev/baike/ |
-| **Developer & GEO** | Dynamic Daily Pillar SVG Badge Generator | https://tianji-ziwei-a26.pages.dev/embed/ |
+| **Developer & GEO** | Widget, Public JSON API & SVG Badge Studio | https://tianji-ziwei-a26.pages.dev/embed/ |
+| **Developer & GEO** | OpenAPI 3.1 Spec & RFC 9727 API Catalog | https://tianji-ziwei-a26.pages.dev/.well-known/api-catalog |
 | **Developer & GEO** | Machine-Readable Reference (`llms.txt`) | https://tianji-ziwei-a26.pages.dev/llms.txt |
 
 ## Contact
