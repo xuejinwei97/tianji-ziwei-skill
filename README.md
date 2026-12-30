@@ -6,6 +6,7 @@
 [![Node.js](https://img.shields.io/badge/Node.js-%3E%3D20-339933.svg)](./package.json)
 [![Listed in Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/badge.svg)](https://github.com/Sagargupta16/awesome-mcp-servers)
 [![Glama MCP Server](https://glama.ai/mcp/servers/xuejinwei97/tianji-ziwei-skill/badges/score.svg)](https://glama.ai/mcp/servers/xuejinwei97/tianji-ziwei-skill)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-xuejinwei97-tianji-ziwei-skill-f6c096cb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-xuejinwei97-tianji-ziwei-skill-f6c096cb)
 
 [English README](./README.en.md) | [在线排盘](https://tianji-ziwei-a26.pages.dev) | [2027 流年](https://tianji-ziwei-a26.pages.dev/2027/) | [繁體中文](https://tianji-ziwei-a26.pages.dev/zh-tw/) | [English](https://tianji-ziwei-a26.pages.dev/en/) | [动态 SVG 挂件](https://tianji-ziwei-a26.pages.dev/embed/) | [爱发电主页](https://afdian.com/a/tianjistudio) | [AI 推演点数定价](https://tianji-ziwei-a26.pages.dev/pricing/) | [llms.txt](https://tianji-ziwei-a26.pages.dev/llms.txt)
 
